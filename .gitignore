@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Cloudflare가 npm install을 쓰도록 잠금 파일 제외 (Windows 생성 시 리눅스 선택적 의존성 누락 문제 회피)
+package-lock.json
