@@ -8,6 +8,7 @@ import { Button } from '@/components/common/Button';
 import { ThemeToggle } from '@/components/common/ThemeToggle';
 import { Modal } from '@/components/common/Modal';
 import { importBoardFromFile } from '@/services/importService';
+import { CoupangBanner } from '@/components/common/CoupangBanner';
 
 export function HomePage() {
   const navigate = useNavigate();
@@ -96,6 +97,8 @@ export function HomePage() {
           </div>
         )}
       </section>
+
+      <CoupangBanner className="mt-12" />
 
       <Modal
         open={deleteTarget !== null}
