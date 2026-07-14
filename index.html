@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko" class="h-full">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#f6f7f9" />
+    <title>플랜칸 PlanKan — 큰 목표도 한 칸부터</title>
+    <meta name="description" content="목표에 맞는 크기의 계획표를 선택하고 생각을 실행 가능한 행동으로 나눠보세요." />
+    <script>
+      // 다크 모드: 새로고침 시 깜빡임 방지를 위해 초기 클래스 설정
+      (function () {
+        try {
+          var stored = localStorage.getItem('plankan-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (stored === 'dark' || (stored === null && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="h-full">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
