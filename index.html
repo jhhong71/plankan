@@ -8,12 +8,11 @@
     <title>플랜칸 PlanKan — 큰 목표도 한 칸부터</title>
     <meta name="description" content="목표에 맞는 크기의 계획표를 선택하고 생각을 실행 가능한 행동으로 나눠보세요." />
     <script>
-      // 다크 모드: 새로고침 시 깜빡임 방지를 위해 초기 클래스 설정
+      // 기본은 라이트 모드. 사용자가 직접 다크로 바꾼 경우에만 다크 적용
+      // (새로고침 시 깜빡임 방지를 위해 렌더 전에 클래스 설정)
       (function () {
         try {
-          var stored = localStorage.getItem('plankan-theme');
-          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-          if (stored === 'dark' || (stored === null && prefersDark)) {
+          if (localStorage.getItem('plankan-theme') === 'dark') {
             document.documentElement.classList.add('dark');
           }
         } catch (e) {}
